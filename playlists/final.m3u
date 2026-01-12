@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 group-title="Brasil | TV Pública",TV Cultura SP
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 group-title="Notícias",France 24 (EN)
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+#EXTINF:-1 group-title="Rádios",CBN
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.m3u8
+#EXTINF:-1 group-title="Rádios",Band News FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
